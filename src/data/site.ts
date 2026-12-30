@@ -122,11 +122,11 @@ export const site = {
   // Copied word for word from the resume's skills block. Keep the two
   // identical: change the resume first, then this.
   skills: [
-    { title: 'AI / GenAI', text: 'RAG, Hybrid Retrieval, BM25, Vector Search, Reciprocal Rank Fusion (RRF), Cross-Encoder Re-ranking, LLM APIs, OpenAI API, Ollama' },
-    { title: 'Languages', text: 'Python, TypeScript, JavaScript, SQL, Dart' },
-    { title: 'Backend', text: 'FastAPI, REST APIs, PostgreSQL, Supabase, Firebase, Firestore, MySQL, Cloud Functions' },
+    { title: 'Languages', text: 'TypeScript, JavaScript, Python, SQL, Dart' },
     { title: 'Frontend / Mobile', text: 'React, Flutter' },
-    { title: 'Cloud / DevOps', text: 'Google Cloud Platform (GCP), Docker, GitHub Actions, Git' },
+    { title: 'Backend', text: 'Node.js, FastAPI, REST APIs, PostgreSQL, Supabase, Firebase, Firestore, Cloud Functions' },
+    { title: 'Cloud / DevOps', text: 'Google Cloud Platform (GCP), GitHub Actions, CI/CD, Git' },
+    { title: 'AI / GenAI', text: 'LLM APIs, OpenAI API, RAG, Hybrid Retrieval, Vector Search, Cross-Encoder Re-ranking, LLM Evaluation' },
   ],
 
   // Move an entry out of here once its file exists in src/content/projects/.
