@@ -45,9 +45,9 @@ export const site = {
   // (or an AI tool) meets the site without the page around it.
   about: {
     summary:
-      'Vinay Purohit is a software engineer in Mumbai, India, with 2.5+ years of experience building mobile and web apps, covering frontend, backend and AI features. He has been the sole developer of Buddy Up Network, a social app for people with disabilities and their caregivers with more than 15,000 users, since its launch, and built rentmyclass, a classroom booking app with Razorpay payments that is live on Google Play.',
+      'Vinay Purohit is a software engineer in Mumbai, India, with 2.5+ years of experience building mobile and web apps, covering frontend, backend and AI features. He is the sole developer of Buddy Up Network, a social app for people with disabilities and their caregivers with more than 15,000 users, and built rentmyclass, a classroom booking app with Razorpay payments that is live on Google Play.',
     facts: [
-      "Current role: Software Developer (Founders' Office) at Spoton Fintech, Mumbai, since May 2024.",
+      "Current role: Software Developer at Spoton Fintech, Mumbai, since May 2024.",
       'Earlier: Applied AI Intern at Kluster, Bangalore, January to April 2024.',
       'Education: B.Tech in Computer Engineering, NMIMS Mumbai, 2020 to 2024. Schooling at The Lawrence School, Lovedale, 2011 to 2020.',
       'Strengths: building a product alone from first requirement to app-store release, making slow systems faster and measuring the result, and shipping AI features with test suites and safety checks.',
@@ -84,10 +84,10 @@ export const site = {
     {
       when: 'May 2024 to now',
       where: 'Mumbai',
-      title: "Software Developer, Founders' Office, Spoton Fintech",
+      title: "Software Developer, Spoton Fintech",
       points: [
         "Built mobile and web apps for the company's clients, covering app screens, backend, AI features and app-store releases",
-        'Sole developer of Buddy Up Network on iOS and Android since launch',
+        'Sole developer of Buddy Up Network on iOS and Android',
         "Cut Buddy Up Network's search time from 8 to 15 s down to 1 to 2.5 s by moving the search from the phone to the server",
         "Shipped the app's AI support assistant, including a three-layer safety check, monitoring and rate limiting",
         'Developed a travel document reader (React, Supabase) and a Bluetooth pipeline monitoring app (Flutter) for other clients',

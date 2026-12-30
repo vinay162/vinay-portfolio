@@ -1,7 +1,7 @@
 ---
 title: Buddy Up Network
 order: 1
-summary: Social app for people with disabilities and their caregivers, on iOS and Android. Sole developer since launch, with releases ongoing. Works with screen readers and includes chat, voice calls and video calls.
+summary: Social app for people with disabilities and their caregivers, on iOS and Android. Sole developer, with releases ongoing. Works with screen readers and includes chat, voice calls and video calls.
 stack: Flutter, Firebase, Cloud Functions (Google Cloud).
 note: Developed at Spoton Fintech for a client.
 ongoing: true
@@ -9,7 +9,7 @@ facts:
   - label: Type
     value: Client product, built at Spoton Fintech
   - label: Role
-    value: Sole developer since launch
+    value: Sole developer
   - label: Built with
     value: Flutter, Firebase, Cloud Functions (Google Cloud), Agora, OpenAI API
 links:
