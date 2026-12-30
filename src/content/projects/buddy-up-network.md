@@ -1,7 +1,7 @@
 ---
 title: Buddy Up Network
 order: 1
-summary: Social app for people with disabilities and their caregivers, on iOS and Android. Sole developer, with releases ongoing. Works with screen readers and includes chat, voice calls and video calls.
+summary: Social app for people with disabilities, on iOS and Android. Sole developer, with releases ongoing. Works with screen readers and includes chat, voice calls and video calls.
 stack: Flutter, Firebase, Cloud Functions (Google Cloud).
 note: Developed at Spoton Fintech for a client.
 ongoing: true
@@ -40,7 +40,7 @@ flow:
 
 ## About the app
 
-Buddy Up Network helps people with disabilities and their caregivers find friends by interest, location and disability. Members can chat, and call each other by voice or video.
+Buddy Up Network helps people with disabilities find friends by interest, location and disability. Members can chat, and call each other by voice or video.
 
 The app is live on Google Play and the App Store, and has more than 15,000 users. Design, backend, both mobile apps, releases and ongoing maintenance are handled by one engineer.
 

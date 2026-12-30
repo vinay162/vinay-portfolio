@@ -45,7 +45,7 @@ export const site = {
   // (or an AI tool) meets the site without the page around it.
   about: {
     summary:
-      'Vinay Purohit is a software engineer in Mumbai, India, with 2.5+ years of experience building mobile and web apps, covering frontend, backend and AI features. He is the sole developer of Buddy Up Network, a social app for people with disabilities and their caregivers with more than 15,000 users, and built rentmyclass, a classroom booking app with Razorpay payments that is live on Google Play.',
+      'Vinay Purohit is a software engineer in Mumbai, India, with 2.5+ years of experience building mobile and web apps, covering frontend, backend and AI features. He is the sole developer of Buddy Up Network, a social app for people with disabilities with more than 15,000 users, and built rentmyclass, a classroom booking app with Razorpay payments that is live on Google Play.',
     facts: [
       "Current role: Software Developer at Spoton Fintech, Mumbai, since May 2024.",
       'Earlier: Applied AI Intern at Kluster, Bangalore, January to April 2024.',
