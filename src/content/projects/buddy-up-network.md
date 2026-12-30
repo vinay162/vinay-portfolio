@@ -20,7 +20,7 @@ links:
   - label: App Store
     url: https://apps.apple.com/in/app/buddy-up-network/id6569240717
 figures:
-  - value: 10,000+
+  - value: 15,000+
     label: users
   - value: 1 to 2.5 s
     label: search time, down from 8 to 15 s
@@ -42,7 +42,7 @@ flow:
 
 Buddy Up Network helps people with disabilities and their caregivers find friends by interest, location and disability. Members can chat, and call each other by voice or video.
 
-The app is live on Google Play and the App Store, and has more than 10,000 users. Design, backend, both mobile apps, releases and ongoing maintenance are handled by one engineer.
+The app is live on Google Play and the App Store, and has more than 15,000 users. Design, backend, both mobile apps, releases and ongoing maintenance are handled by one engineer.
 
 ## How it works
 
@@ -73,6 +73,6 @@ Screens are labelled and grouped so a screen reader announces them in a sensible
 | Search time | 8 to 15 s | 1 to 2.5 s |
 | App size | | 43% smaller |
 | Download time | 26 s | 13 s |
-| Users | | 10,000+ |
+| Users | | 15,000+ |
 
 <small>App size and download time are the figures Google Play reported for the optimised release.</small>

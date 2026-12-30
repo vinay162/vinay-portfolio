@@ -123,7 +123,7 @@ if (lore) {
 }
 
 // Files for search engines, link previews and AI readers
-for (const name of ['llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap-index.xml', '404.html', 'og-2.png', 'favicon.svg']) {
+for (const name of ['llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap-index.xml', '404.html', 'og-3.png', 'favicon.svg']) {
   if (!existsSync(join(DIST, name))) fail(`${name} missing`);
 }
 const llms = read('llms.txt');
