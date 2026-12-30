@@ -86,7 +86,7 @@ function mustContain(page, text, needles) {
 const home = read('index.html');
 mustContain('index.html', home, [
   'Vinay Purohit',
-  'Software Engineer | Full-Stack, Backend &amp; AI/GenAI',
+  'Full-Stack Software Engineer | React, Node.js, Python, Flutter',
   'href="/projects/lore/"',
   'https://play.google.com/store/apps/details?id=com.network.buddyup',
   'https://apps.apple.com/in/app/buddy-up-network/id6569240717',
@@ -123,7 +123,7 @@ if (lore) {
 }
 
 // Files for search engines, link previews and AI readers
-for (const name of ['llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap-index.xml', '404.html', 'og-3.png', 'favicon.svg']) {
+for (const name of ['llms.txt', 'llms-full.txt', 'robots.txt', 'sitemap-index.xml', '404.html', 'og-4.png', 'favicon.svg']) {
   if (!existsSync(join(DIST, name))) fail(`${name} missing`);
 }
 const llms = read('llms.txt');

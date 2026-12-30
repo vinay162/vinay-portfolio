@@ -25,10 +25,10 @@ export interface UpcomingProject {
 export const site = {
   name: 'Vinay Purohit',
   // Same title as the resume, so the two always match.
-  role: 'Software Engineer | Full-Stack, Backend & AI/GenAI',
-  jobTitle: 'Software Engineer',
+  role: 'Full-Stack Software Engineer | React, Node.js, Python, Flutter',
+  jobTitle: 'Full-Stack Software Engineer',
   location: 'Mumbai, India',
-  title: 'Vinay Purohit, Software Engineer | Full-Stack, Backend & AI/GenAI',
+  title: 'Vinay Purohit, Full-Stack Software Engineer | React, Node.js, Python, Flutter',
   // Shown under the title in link previews and search results: key facts first.
   description:
     '2.5+ years of experience. Sole developer of a social app with 15,000+ users, and built a booking app with Razorpay payments, live on Google Play. Based in Mumbai.',

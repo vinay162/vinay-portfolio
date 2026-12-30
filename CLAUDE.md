@@ -85,9 +85,9 @@ Patterns already in place, so keep them working:
 
 ## Link preview image
 
-`public/og-3.png` is generated from `scripts/og-image.html` (instructions
+`public/og-4.png` is generated from `scripts/og-image.html` (instructions
 at the top of that file). Keep everything in the centre square, because
-some apps crop it. When it changes, give it a new name (`og-3.png`) and
+some apps crop it. When it changes, give it a new name (`og-4.png`) and
 update `src/layouts/Base.astro`, so apps fetch the new one.
 
 ## Rules
